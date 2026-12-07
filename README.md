@@ -1,4 +1,4 @@
-# 湘知古香事 · 莲馨香囊宣传站（静态版，给 Cloudflare Pages）
+# 香辅湘承 · 莲馨香囊宣传站（静态版，给 Cloudflare Pages）
 
 由 Flask 版（`main` 分支，commit 99d6530）构建的纯静态站：
 - `index.html`：同一份模板渲染出的静态页面，产品、香型、工艺与 Flask 版一致；
