@@ -1,4 +1,4 @@
-/* 湘知古香事 · 莲馨香囊宣传站
+/* 香辅湘承 · 莲馨香囊宣传站
    配色：宣纸米白 + 湘绣朱红 + 黛青 + 金线，衬线体标题，突出湖湘非遗质感。
    响应式：桌面三列 -> 平板两列 -> 手机单列。 */
 :root {
@@ -45,10 +45,10 @@ a { color: var(--red); }
 .topbar-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
 .seal {
-  display: inline-flex; align-items: center; justify-content: center;
+  display: inline-grid; place-items: center;
   width: 42px; height: 42px; border-radius: 6px;
   background: var(--red); color: var(--paper-2);
-  font-family: "Songti SC", serif; font-size: 19px; letter-spacing: 1px;
+  font-family: "Songti SC", serif; font-size: 15px; line-height: 1.15; letter-spacing: 1px; text-align: center;
 }
 .brand-text { display: flex; flex-direction: column; line-height: 1.3; }
 .brand-text strong { font-family: "Songti SC", serif; font-size: 19px; }
